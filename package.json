@@ -1,0 +1,23 @@
+{
+  "name": "saucedemo-e2e-frameworks",
+  "version": "1.0.0",
+  "description": "E2E frameworks for saucedemo.com using multiple frameworks",
+  "type": "module",
+  "scripts": {
+    "test:puppeteer": "node --experimental-vm-modules node_modules/jest/bin/jest.js frameworks/puppeteer/login.test.js",
+    "test:playwright": "node --experimental-vm-modules node_modules/jest/bin/jest.js frameworks/playwright/login.test.js",
+    "test:selenium": "node --experimental-vm-modules node_modules/jest/bin/jest.js frameworks/selenium/login.test.js",
+    "test:cypress": "node --experimental-vm-modules node_modules/jest/bin/jest.js frameworks/cypress/login.test.js",
+    "benchmark": "node benchmark.js",
+    "analyze": "node utils/analyzeBenchmarks.js",
+    "install:browsers": "playwright install chromium"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.48.0",
+    "cypress": "^13.15.0",
+    "jest": "^30.2.0",
+    "jest-puppeteer": "^11.0.0",
+    "puppeteer": "^23.11.1",
+    "selenium-webdriver": "^4.27.0"
+  }
+}
